@@ -179,6 +179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d54f743a8926b5b4faade84689a46f58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+
   canFall: 0
   playerCheckDistance: 0
   xOffsetEndPoint: 0

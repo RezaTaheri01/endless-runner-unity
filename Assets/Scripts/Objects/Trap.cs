@@ -50,7 +50,17 @@ public class Trap : MonoBehaviour
         bool canSpawn = chanceToSpawn > Random.Range(0, 100);
 
         if (!canSpawn)
+
+    [SerializeField, Range(0, 100)]
+    protected int chanceToSpawn = 60;
+
+    protected virtual void Start()
+    {
+        // Decide whether this trap should appear when the level starts.
+        if (Random.Range(0, 100) > chanceToSpawn)
+        {
             Destroy(gameObject);
+        }
     }
 
     #endregion
