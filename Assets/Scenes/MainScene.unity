@@ -26469,7 +26469,7 @@ GameObject:
   - component: {fileID: 1805903022}
   - component: {fileID: 1805903023}
   - component: {fileID: 1805903024}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -33736,7 +33736,7 @@ GameObject:
   - component: {fileID: 1014162007868473189}
   m_Layer: 3
   m_Name: Platform
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
