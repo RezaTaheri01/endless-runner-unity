@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6537535355490016103}
   - component: {fileID: 518735848025348205}
+  - component: {fileID: 7310115213240994309}
   - component: {fileID: 8362443768417628808}
   - component: {fileID: 1029279483176882472}
   m_Layer: 0
@@ -93,6 +94,33 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!50 &7310115213240994309
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528973212644456610}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!61 &8362443768417628808
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -151,6 +179,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d54f743a8926b5b4faade84689a46f58, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  canFall: 0
+  playerCheckDistance: 2
+  xOffsetEndPoint: 0
+  fallSpeed: 4
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  destroyDelay: 1
   chanceToSpawn: 60
 --- !u!1 &5053394923339317106
 GameObject:
