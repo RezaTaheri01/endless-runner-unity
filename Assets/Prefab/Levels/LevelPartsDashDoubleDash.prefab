@@ -1255,6 +1255,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5669363532073489456}
     m_Modifications:
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: canFall
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: destroyDelay
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: chanceToSpawn
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: xOffsetEndPoint
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: playerCheckDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5053394923339317106, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
       propertyPath: m_Name
       value: Trap (11)
@@ -1547,6 +1567,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3757709461684215454}
     m_Modifications:
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: canFall
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: destroyDelay
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: chanceToSpawn
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: xOffsetEndPoint
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: playerCheckDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5053394923339317106, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
       propertyPath: m_Name
       value: Trap (10)
@@ -2989,6 +3029,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3757709461684215454}
     m_Modifications:
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: canFall
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: destroyDelay
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: chanceToSpawn
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: xOffsetEndPoint
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: playerCheckDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5053394923339317106, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
       propertyPath: m_Name
       value: Trap (6)
@@ -3909,6 +3969,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5669363532073489456}
     m_Modifications:
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: canFall
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: destroyDelay
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: chanceToSpawn
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: xOffsetEndPoint
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1029279483176882472, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
+      propertyPath: playerCheckDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5053394923339317106, guid: 670dd32a846380542994e0b90f341fe4, type: 3}
       propertyPath: m_Name
       value: Trap (7)
