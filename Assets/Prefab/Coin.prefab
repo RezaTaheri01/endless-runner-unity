@@ -174,3 +174,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f4d46ccdbd71df4ba228b49dcc20681, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  moveDistance: 0.5
+  fadeDuration: 0.3

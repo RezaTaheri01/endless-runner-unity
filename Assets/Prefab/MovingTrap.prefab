@@ -58,7 +58,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 906895229725387130}
   - {fileID: 6904652749354782363}
@@ -180,7 +180,7 @@ SpriteRenderer:
   m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -712631045867808456, guid: b670ab75dde984907b8570040daa08c5, type: 3}
-  m_Color: {r: 0.3735848, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.6392157, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -201,6 +201,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d48c09e4cd1365545901305c9df9aa2e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  canFall: 0
+  playerCheckDistance: 3
+  xOffsetEndPoint: 0
+  fallSpeed: 1
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  destroyDelay: 1
+  chanceToSpawn: 60
   speed: 3
   rotationSpeed: 250
   movePoints:

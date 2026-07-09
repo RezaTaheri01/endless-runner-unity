@@ -415,7 +415,7 @@ public class PlayerMovement : MonoBehaviour
         else if (!isDead)
             movementDisabled = false;
 
-        if (Mathf.Abs(rb.linearVelocityY) > 0.1f && isSliding)
+        if (Mathf.Abs(rb.linearVelocityY) > 0.1f && isSliding && !ceilingDetected)
         {
             isSliding = false;
         }
